@@ -1,6 +1,7 @@
 [workspace]
 members = [
     "argh",
+    "argh2",
     "argh_derive",
     "argh_shared",
 ]
